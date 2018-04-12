@@ -1,15 +1,15 @@
 # Compression v0.6
 
-| file     | CityGML size | textures | CityJSON | CityJSON compressed | compression |
-| -------- | ------------ | -------- |-------- | ------------------- | ----------- |
-| [Montréal VM05](http://donnees.ville.montreal.qc.ca/dataset/maquette-numerique-batiments-citygml-lod2-avec-textures/resource/36047113-aa19-4462-854a-cdcd6281a5af) | 42.0MB | yes | 5.7MB | 5.4MB | 7.8 |
-| [CityGML v2 demo "Railway"](https://www.citygml.org/samplefiles/) | 34.0MB | yes | 4.5MB | 4.3MB | 8.1 |
-| [Rotteram Delfshaven](http://rotterdamopendata.nl/dataset/rotterdam-3d-bestanden/resource/edacea54-76ce-41c7-a0cc-2ebe5750ac18) | 15.0MB | yes | 2.8MB | 2.6MB | 5.4 |
-| [CityGML demo "GeoRes"](https://www.citygml.org/samplefiles/) | 4.1MB | yes | 582KB | 524KB | 8.0 |
+| file     | CityGML size (original) | CityGML size (w/o spaces) | textures | CityJSON | CityJSON compressed | compression |
+| -------- | ----------------------- | ------------------------- |--------- | -------- | ------------------- | ----------- |
+| [Montréal VM05](http://donnees.ville.montreal.qc.ca/dataset/maquette-numerique-batiments-citygml-lod2-avec-textures/resource/36047113-aa19-4462-854a-cdcd6281a5af) | 56MB | 42MB | yes | 5.7MB | 5.4MB | 7.8 |
+| [CityGML v2 demo "Railway"](https://www.citygml.org/samplefiles/) | 45MB | 34MB | yes | 4.5MB | 4.3MB | 8.1 |
+| [Rotteram Delfshaven](http://rotterdamopendata.nl/dataset/rotterdam-3d-bestanden/resource/edacea54-76ce-41c7-a0cc-2ebe5750ac18) | 16MB | 15MB | yes | 2.8MB | 2.6MB | 5.4 |
+| [CityGML demo "GeoRes"](https://www.citygml.org/samplefiles/) | 4.3MB | 4.1MB | yes | 582KB | 524KB | 8.0 |
 | [Waldbruecke](https://www.opengeodata.nrw.de/produkte/geobasis/3d-gm/) | 3.2MB | no | 659KB | 654KB | 5.0 |
-| [Vienna (the demo file)](https://www.data.gv.at/katalog/dataset/86d88cae-ad97-4476-bae5-73488a12776d) | 36.0MB | no | 5.6MB | 5.3MB | 6.8 |
+| [Vienna (the demo file)](https://www.data.gv.at/katalog/dataset/86d88cae-ad97-4476-bae5-73488a12776d) | 37MB | 36MB | no | 5.6MB | 5.3MB | 6.8 |
 
-
+* compression = CityGML size (w/o spaces) / CityJSON compressed
 * CityGML files have all the carriage returns, tabs and spaces removed with [this script](https://gist.github.com/hugoledoux/acc66a41b2262ff9b8efb7cf515440f9)
 * CityJSON do not contain CR or spaces or any formatting
 * the file size doesn't take into account the size of the textures files (PNG, JPG, etc) since CityJSON refers to the same ones. It does take into account the space it takes to refer to these
