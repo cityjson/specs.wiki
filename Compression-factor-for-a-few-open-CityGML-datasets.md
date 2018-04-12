@@ -12,3 +12,4 @@
 
 * CityGML files have all the carriage returns, tabs and spaces removed with [this script](https://gist.github.com/hugoledoux/acc66a41b2262ff9b8efb7cf515440f9)
 * CityJSON do not contain CR or spaces or any formatting
+* the file size doesn't take into account the size of the textures files (PNG, JPG, etc) since CityJSON refers to the same ones. It does take into account the space it takes to refer to these
