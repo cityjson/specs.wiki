@@ -9,5 +9,6 @@
 | [Waldbruecke](https://www.opengeodata.nrw.de/produkte/geobasis/3d-gm/) | 3.2MB | no | 659KB | 654KB | 5.0 |
 | [Vienna (the demo file)](https://www.data.gv.at/katalog/dataset/86d88cae-ad97-4476-bae5-73488a12776d) | 36.0MB | no | 5.6MB | 5.3MB | 6.8 |
 
-* CityGML files have all the carriage returns and tabs and spaces with [this script](https://gist.github.com/hugoledoux/acc66a41b2262ff9b8efb7cf515440f9)
+
+* CityGML files have all the carriage returns, tabs and spaces removed with [this script](https://gist.github.com/hugoledoux/acc66a41b2262ff9b8efb7cf515440f9)
 * CityJSON do not contain CR or spaces or any formatting
