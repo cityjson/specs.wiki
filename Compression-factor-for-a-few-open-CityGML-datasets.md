@@ -2,10 +2,11 @@
 
 | file     | CityGML size (original) | CityGML size (w/o spaces) | textures | CityJSON | CityJSON compressed | compression |
 | -------- | ----------------------- | ------------------------- |--------- | -------- | ------------------- | ----------- |
-| [Montréal VM05](http://donnees.ville.montreal.qc.ca/dataset/maquette-numerique-batiments-citygml-lod2-avec-textures/resource/36047113-aa19-4462-854a-cdcd6281a5af) | 56MB | 42MB | yes | 5.7MB | 5.4MB | 7.8 |
-| [CityGML v2 demo "Railway"](https://www.citygml.org/samplefiles/) | 45MB | 34MB | yes | 4.5MB | 4.3MB | 8.1 |
-| [Rotterdam Delfshaven](http://rotterdamopendata.nl/dataset/rotterdam-3d-bestanden/resource/edacea54-76ce-41c7-a0cc-2ebe5750ac18) | 16MB | 15MB | yes | 2.8MB | 2.6MB | 5.4 |
 | [CityGML demo "GeoRes"](https://www.citygml.org/samplefiles/) | 4.3MB | 4.1MB | yes | 582KB | 524KB | 8.0 |
+| [CityGML v2 demo "Railway"](https://www.citygml.org/samplefiles/) | 45MB | 34MB | yes | 4.5MB | 4.3MB | 8.1 |
+| [Montréal VM05](http://donnees.ville.montreal.qc.ca/dataset/maquette-numerique-batiments-citygml-lod2-avec-textures/resource/36047113-aa19-4462-854a-cdcd6281a5af) | 56MB | 42MB | yes | 5.7MB | 5.4MB | 7.8 |
+| [New York LoD2 (DA13)](https://www1.nyc.gov/site/doitt/initiatives/3d-building.page) | 590MB | 574MB | no | 110MB | 105MB | 5.5 |
+| [Rotterdam Delfshaven](http://rotterdamopendata.nl/dataset/rotterdam-3d-bestanden/resource/edacea54-76ce-41c7-a0cc-2ebe5750ac18) | 16MB | 15MB | yes | 2.8MB | 2.6MB | 5.4 |
 | [Vienna (the demo file)](https://www.data.gv.at/katalog/dataset/86d88cae-ad97-4476-bae5-73488a12776d) | 37MB | 36MB | no | 5.6MB | 5.3MB | 6.8 |
 
 * compression = CityGML size (w/o spaces) / CityJSON compressed
