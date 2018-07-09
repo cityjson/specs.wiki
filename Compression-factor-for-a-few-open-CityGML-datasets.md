@@ -1,7 +1,7 @@
 # Compression v0.6
 
 | file     | CityGML size (original) | CityGML size (w/o spaces) [1] | textures | CityJSON [2] | compression [3] |
-| -------- | ----------------------- | ------------------------- |--------- | -------- | ------------------- | ----------- |
+| -------- | ----------------------- | ----------------------------- |--------- | ------------ | --------------- | 
 | [CityGML demo "GeoRes"](https://www.citygml.org/samplefiles/) | 4.3MB | 4.1MB | yes | 524KB | 8.0 |
 | [CityGML v2 demo "Railway"](https://www.citygml.org/samplefiles/) | 45MB | 34MB | yes | 4.3MB | 8.1 |
 | [Den Haag "tile 01"](https://data.overheid.nl/data/dataset/3d-model-den-haag) | 23MB | 18MB | no, material | 2.9MB | 6.2 |
