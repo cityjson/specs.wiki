@@ -1,4 +1,4 @@
-# Compression v0.6
+# Compression v0.9
 
 | file     | CityGML size (original) | CityGML size (w/o spaces) [1] | textures | CityJSON [2] | compression [3] |
 | -------- | ----------------------- | ----------------------------- |--------- | ------------ | --------------- | 
